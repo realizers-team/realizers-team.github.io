@@ -26,7 +26,14 @@ const SITE = {
     { src: "images/screenshots/stone-guardian.jpg", alt: "The climber raises a sword against a stone guardian" },
     { src: "images/screenshots/lava-fields.jpg", alt: "Fighting beside a lake of lava" },
     { src: "images/screenshots/frozen-plains.jpg", alt: "Monsters frozen in ice among giant horns on the plains" },
-    { src: "images/screenshots/beach.jpg", alt: "The climber stands on a quiet beach under a palm tree" }
+    { src: "images/screenshots/beach.jpg", alt: "The climber stands on a quiet beach under a palm tree" },
+    { src: "images/screenshots/keeper-fight.jpg", alt: "The climber swings a greatsword at the horned keeper of the tenth floor" },
+    { src: "images/screenshots/mountain-hammer.jpg", alt: "The climber raises a war hammer over monsters in the misty mountains" },
+    { src: "images/screenshots/volcano-greatsword.jpg", alt: "A greatsword strike beside a river of lava" },
+    { src: "images/screenshots/frost-by-the-lava.jpg", alt: "A frost field freezes a monster on the edge of a lava lake" },
+    { src: "images/screenshots/wasteland-longsword.jpg", alt: "A longsword strike against armored soldiers inside the wasteland walls" },
+    { src: "images/screenshots/storm-orbs.jpg", alt: "Storm orbs circle the climber on the volcano" },
+    { src: "images/screenshots/forest-sword.jpg", alt: "A sword strike among ferns and pale sand in the forest" }
   ],
 
   // 층 소개
