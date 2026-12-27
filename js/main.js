@@ -138,6 +138,8 @@
   });
 
   // ── 언어 (고정 문구는 js/i18n.js가 바꾸고, 여기서는 content.js로 만든 부분을 다시 그림)
+  const languageButton = byId("language-button");
+  const languageOptions = byId("language-panel").querySelectorAll("[data-language]");
   const shotImages = byId("shot-grid").querySelectorAll("img");
   const showLanguage = () => {
     floorTabs.forEach((tab, index) => { tab.querySelector("span").textContent = pick(SITE.floors[index].name); });
@@ -146,8 +148,32 @@
     showVideos();
     showNews();
     byId("copy-status").textContent = "";
-    byId("language").value = I18N.language;
+    for (const option of languageOptions) {
+      const isCurrent = option.dataset.language === I18N.language;
+      if (isCurrent) { option.setAttribute("aria-current", "true"); byId("language-name").textContent = option.textContent; }
+      else option.removeAttribute("aria-current");
+    }
+    languageButton.setAttribute("aria-label", `${text("chooseLanguage")}: ${byId("language-name").textContent}`);
   };
-  byId("language").addEventListener("change", event => { I18N.choose(event.target.value); showLanguage(); });
+  const setLanguagePanel = open => {
+    byId("language-panel").hidden = !open;
+    languageButton.setAttribute("aria-expanded", String(open));
+    if (open) setMenu(false);
+  };
+  languageButton.addEventListener("click", () => setLanguagePanel(byId("language-panel").hidden));
+  menuButton.addEventListener("click", () => setLanguagePanel(false));
+  for (const option of languageOptions) {
+    option.addEventListener("click", () => {
+      I18N.choose(option.dataset.language);
+      showLanguage();
+      setLanguagePanel(false);
+      languageButton.focus();
+    });
+  }
+  document.addEventListener("click", event => { if (!byId("language").contains(event.target)) setLanguagePanel(false); });
+  byId("language").addEventListener("focusout", event => { if (event.relatedTarget && !byId("language").contains(event.relatedTarget)) setLanguagePanel(false); });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !byId("language-panel").hidden) { setLanguagePanel(false); languageButton.focus(); }
+  });
   showLanguage();
 }

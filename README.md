@@ -26,7 +26,7 @@ Realizers Team 개발사 사이트. 빌드 과정 없이 `main` 브랜치에 올
 
 ## 언어 (영어·중국어 간체·중국어 번체·일본어)
 
-상단의 언어 선택으로 바뀝니다. 처음에는 방문자의 브라우저 언어로 보이고, 고른 언어는 다음 방문에도 유지됩니다.
+오른쪽 위 지구본 버튼에서 언어를 고르면 페이지의 모든 문구가 그 언어로 바뀝니다. 처음에는 방문자의 브라우저 언어로 보이고, 고른 언어는 다음 방문에도 유지됩니다.
 특정 언어로 바로 여는 주소: `https://realizers-team.github.io/?lang=ja` (`en`, `zh-Hans`, `zh-Hant`, `ja`)
 
 | 고칠 문구 | 위치 |
@@ -40,4 +40,4 @@ Realizers Team 개발사 사이트. 빌드 과정 없이 `main` 브랜치에 올
 ## 그 외 문구
 
 소개·지원 등 고정 문구는 `index.html`, 색과 배치는 `css/style.css`에 있습니다.
-글꼴 Alegreya Sans는 SIL Open Font License 1.1 (`fonts/OFL.txt`).
+지구본 아이콘은 Feather(MIT License), 글꼴 Alegreya Sans는 SIL Open Font License 1.1 (`fonts/OFL.txt`).

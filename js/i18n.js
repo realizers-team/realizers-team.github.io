@@ -8,7 +8,7 @@ const TRANSLATIONS = {
   "zh-Hans": {
     pageTitle: "Realizers Team | 《Trialspire》开发团队",
     pageDescription: "Realizers Team 是一家独立游戏工作室，正在制作第三人称动作 RPG《Trialspire》：攀登一座每层都有不同试炼的高塔。",
-    skip: "跳到正文", menu: "菜单", language: "语言",
+    skip: "跳到正文", menu: "菜单", chooseLanguage: "选择语言",
     navVideos: "视频", navScreenshots: "截图", navNews: "新闻", navAbout: "关于我们", navCommunity: "社区", navSupport: "支持",
     heroAlt: "戴兜帽的攀登者站在木栈桥上，眺望平静的海面",
     tagline: "每一层，都是不同的试炼。",
@@ -31,7 +31,7 @@ const TRANSLATIONS = {
   "zh-Hant": {
     pageTitle: "Realizers Team | 《Trialspire》開發團隊",
     pageDescription: "Realizers Team 是一家獨立遊戲工作室，正在製作第三人稱動作 RPG《Trialspire》：攀登一座每層都有不同試煉的高塔。",
-    skip: "跳到主要內容", menu: "選單", language: "語言",
+    skip: "跳到主要內容", menu: "選單", chooseLanguage: "選擇語言",
     navVideos: "影片", navScreenshots: "螢幕截圖", navNews: "最新消息", navAbout: "關於我們", navCommunity: "社群", navSupport: "支援",
     heroAlt: "戴著兜帽的攀登者站在木棧橋上，眺望平靜的海面",
     tagline: "每一層，都是不同的試煉。",
@@ -54,7 +54,7 @@ const TRANSLATIONS = {
   "ja": {
     pageTitle: "Realizers Team | 『Trialspire』開発チーム",
     pageDescription: "Realizers Team は、階ごとに異なる試練が待つ塔を登る三人称視点のアクションRPG『Trialspire』を開発しているインディーゲームスタジオです。",
-    skip: "本文へ移動", menu: "メニュー", language: "言語",
+    skip: "本文へ移動", menu: "メニュー", chooseLanguage: "言語を選択",
     navVideos: "動画", navScreenshots: "スクリーンショット", navNews: "ニュース", navAbout: "私たちについて", navCommunity: "コミュニティ", navSupport: "サポート",
     heroAlt: "木の桟橋に立ち、穏やかな海を見渡すフード姿の登塔者",
     tagline: "階ごとに、異なる試練。",

@@ -48,7 +48,17 @@ section>.wrap{padding-block:clamp(56px,8vw,112px)}
 .top nav a,.menu{white-space:nowrap}
 .top nav a{display:flex;align-items:center;min-height:44px;padding-inline:12px;font-weight:700;text-decoration:none;border-radius:6px}
 .top nav a:hover{background:#ffffff59}
-.language{min-height:44px;max-width:9.5em;padding-inline:10px;border:2px solid var(--ink);border-radius:6px;background:var(--sky);color:var(--ink);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.language{position:relative}
+.language-button{display:flex;align-items:center;gap:8px;min-height:44px;padding-inline:12px;border:0;border-radius:6px;background:none;font-weight:700;white-space:nowrap}
+.language-button:hover,.language-button[aria-expanded=true]{background:#ffffff59}
+.language-button svg{flex:none}
+.language-panel{position:absolute;top:calc(100% + 8px);right:0;width:240px;padding:16px 8px 8px;border-radius:6px;background:var(--white);box-shadow:0 12px 32px #0b222940}
+.language-panel p{padding:0 12px 8px;font-size:17px}
+.language-panel ul{list-style:none;padding:0}
+.language-panel li button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;padding-inline:12px;border:0;border-radius:4px;background:none;font-weight:700;text-align:left}
+.language-panel li button:hover{background:var(--sky-pale)}
+.language-panel li button[aria-current]{background:var(--sky-pale)}
+.language-panel li button[aria-current]::after{content:"";width:6px;height:12px;margin-right:4px;border:solid var(--ink);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
 .menu{display:none;min-height:44px;padding-inline:16px;border:2px solid var(--ink);border-radius:6px;background:none;font-weight:700}
 
 /* 첫 화면: 이미지 하늘 위쪽을 단색 하늘로 이어 붙임 */
@@ -164,7 +174,9 @@ footer{background:var(--deep);color:var(--mist)}
   .top{gap:8px}
   .brand{gap:8px;font-size:18px}
   .brand img{width:40px;height:auto}
-  .language{padding-inline:4px;font-size:15px}
+  .language{position:static}
+  .language-button{gap:6px;padding-inline:6px;font-size:16px}
+  .language-panel{left:18px;right:18px;width:auto;top:calc(100% + 4px)}
   .menu{padding-inline:10px}
   .floor-list{grid-template-columns:repeat(5,minmax(0,1fr))}
   .viewer-bar button{padding-inline:10px}
