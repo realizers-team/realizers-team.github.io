@@ -6,8 +6,8 @@
 // ─────────────────────────────────────────────────────────────
 const TRANSLATIONS = {
   "zh-Hans": {
-    pageTitle: "Realizers Team | 《Trialspire》开发团队",
-    pageDescription: "Realizers Team 是一家独立游戏工作室，正在制作第三人称动作 RPG《Trialspire》：攀登一座每层都有不同试炼的高塔。",
+    pageTitle: "Realizers Team | 《Realmspire》开发团队",
+    pageDescription: "Realizers Team 是一家独立游戏工作室，正在制作第三人称动作 RPG《Realmspire》：攀登一座每层都有不同试炼的高塔。",
     skip: "跳到正文", menu: "菜单", chooseLanguage: "选择语言",
     navVideos: "视频", navScreenshots: "截图", navNews: "新闻", navAbout: "关于我们", navCommunity: "社区", navSupport: "支持",
     heroAlt: "戴兜帽的攀登者站在木栈桥上，眺望平静的海面",
@@ -20,17 +20,17 @@ const TRANSLATIONS = {
     buildTitle: "打造你的攀登之路", buildText: "选择武器和防具，在铁匠铺制作与强化装备，在训练场学习技能，并在楼层之间光顾商店。",
     returnTitle: "倒下，归来，再次攀登", returnText: "每通过一层，进度都会保存。倒下后，将从上次通过的楼层重新开始。",
     videosTitle: "视频", shotsTitle: "截图", shotsLead: "画面取自开发中的版本，正式推出前可能会有变动。", newsTitle: "新闻",
-    aboutTitle: "关于我们", aboutText1: "Realizers Team 是一家独立游戏工作室。名字就是我们的信念：我们是让梦想成真的人。", aboutText2: "我们正在制作 PC 平台的动作 RPG《Trialspire》，塔中的每一层都会改变规则。",
+    aboutTitle: "关于我们", aboutText1: "Realizers Team 是一家独立游戏工作室。名字就是我们的信念：我们是让梦想成真的人。", aboutText2: "我们正在制作 PC 平台的动作 RPG《Realmspire》，塔中的每一层都会改变规则。",
     logoAlt: "Realizers Team 标志：手写的工作室名称上方有两朵蓝色的云",
     communityTitle: "与我们一起攀登", communityText: "想了解开发进展、提问或告诉我们你的想法，欢迎来我们的 Discord。",
     supportTitle: "支持", supportText: "如有疑问、遇到问题或媒体垂询，请发送邮件至以下地址。", copy: "复制地址", copied: "已复制", copyFailed: "无法复制，请手动选择上方的地址。",
-    bugTitle: "反馈《Trialspire》的问题", bugStep1: "打开暂停菜单，选择“反馈问题”。", bugStep2: "描述发生的情况，然后保存报告。报告只保存在你的电脑上，不会自动发送任何内容。", bugStep3: "选择“打开文件夹”，将该文件夹中的所有文件作为附件，通过邮件发送给我们。",
+    bugTitle: "反馈《Realmspire》的问题", bugStep1: "打开暂停菜单，选择“反馈问题”。", bugStep2: "描述发生的情况，然后保存报告。报告只保存在你的电脑上，不会自动发送任何内容。", bugStep3: "选择“打开文件夹”，将该文件夹中的所有文件作为附件，通过邮件发送给我们。",
     email: "邮件", backToTop: "回到顶部", viewer: "截图查看器", previous: "上一张", next: "下一张", close: "关闭", play: "播放",
     notFoundPage: "找不到页面 | Realizers Team", notFoundTitle: "这里没有楼层", notFoundText: "你要找的页面不存在。", notFoundBack: "回到起点"
   },
   "zh-Hant": {
-    pageTitle: "Realizers Team | 《Trialspire》開發團隊",
-    pageDescription: "Realizers Team 是一家獨立遊戲工作室，正在製作第三人稱動作 RPG《Trialspire》：攀登一座每層都有不同試煉的高塔。",
+    pageTitle: "Realizers Team | 《Realmspire》開發團隊",
+    pageDescription: "Realizers Team 是一家獨立遊戲工作室，正在製作第三人稱動作 RPG《Realmspire》：攀登一座每層都有不同試煉的高塔。",
     skip: "跳到主要內容", menu: "選單", chooseLanguage: "選擇語言",
     navVideos: "影片", navScreenshots: "螢幕截圖", navNews: "最新消息", navAbout: "關於我們", navCommunity: "社群", navSupport: "支援",
     heroAlt: "戴著兜帽的攀登者站在木棧橋上，眺望平靜的海面",
@@ -43,17 +43,17 @@ const TRANSLATIONS = {
     buildTitle: "打造你的攀登之路", buildText: "選擇武器和防具，在鐵匠鋪製作與強化裝備，在訓練所學習技能，並在樓層之間光顧商店。",
     returnTitle: "倒下，歸來，再次攀登", returnText: "每通過一層，進度都會儲存。倒下後，將從上次通過的樓層重新開始。",
     videosTitle: "影片", shotsTitle: "螢幕截圖", shotsLead: "畫面取自開發中的版本，正式推出前可能會有變動。", newsTitle: "最新消息",
-    aboutTitle: "關於我們", aboutText1: "Realizers Team 是一家獨立遊戲工作室。名字就是我們的信念：我們是讓夢想成真的人。", aboutText2: "我們正在製作 PC 平台的動作 RPG《Trialspire》，塔中的每一層都會改變規則。",
+    aboutTitle: "關於我們", aboutText1: "Realizers Team 是一家獨立遊戲工作室。名字就是我們的信念：我們是讓夢想成真的人。", aboutText2: "我們正在製作 PC 平台的動作 RPG《Realmspire》，塔中的每一層都會改變規則。",
     logoAlt: "Realizers Team 標誌：手寫的工作室名稱上方有兩朵藍色的雲",
     communityTitle: "與我們一起攀登", communityText: "想了解開發進度、提問或告訴我們你的想法，歡迎來我們的 Discord。",
     supportTitle: "支援", supportText: "如有疑問、遇到問題或媒體洽詢，請寄電子郵件至以下地址。", copy: "複製地址", copied: "已複製", copyFailed: "無法複製，請手動選取上方的地址。",
-    bugTitle: "回報《Trialspire》的錯誤", bugStep1: "開啟暫停選單，選擇「回報錯誤」。", bugStep2: "描述發生的情況，然後儲存報告。報告只會存在你的電腦上，不會自動傳送任何內容。", bugStep3: "選擇「開啟資料夾」，將該資料夾中的所有檔案附加到電子郵件寄給我們。",
+    bugTitle: "回報《Realmspire》的錯誤", bugStep1: "開啟暫停選單，選擇「回報錯誤」。", bugStep2: "描述發生的情況，然後儲存報告。報告只會存在你的電腦上，不會自動傳送任何內容。", bugStep3: "選擇「開啟資料夾」，將該資料夾中的所有檔案附加到電子郵件寄給我們。",
     email: "電子郵件", backToTop: "回到頂端", viewer: "螢幕截圖檢視器", previous: "上一張", next: "下一張", close: "關閉", play: "播放",
     notFoundPage: "找不到頁面 | Realizers Team", notFoundTitle: "這裡沒有樓層", notFoundText: "你要找的頁面不存在。", notFoundBack: "回到起點"
   },
   "ja": {
-    pageTitle: "Realizers Team | 『Trialspire』開発チーム",
-    pageDescription: "Realizers Team は、階ごとに異なる試練が待つ塔を登る三人称視点のアクションRPG『Trialspire』を開発しているインディーゲームスタジオです。",
+    pageTitle: "Realizers Team | 『Realmspire』開発チーム",
+    pageDescription: "Realizers Team は、階ごとに異なる試練が待つ塔を登る三人称視点のアクションRPG『Realmspire』を開発しているインディーゲームスタジオです。",
     skip: "本文へ移動", menu: "メニュー", chooseLanguage: "言語を選択",
     navVideos: "動画", navScreenshots: "スクリーンショット", navNews: "ニュース", navAbout: "私たちについて", navCommunity: "コミュニティ", navSupport: "サポート",
     heroAlt: "木の桟橋に立ち、穏やかな海を見渡すフード姿の登塔者",
@@ -66,11 +66,11 @@ const TRANSLATIONS = {
     buildTitle: "自分だけの登り方", buildText: "武器と防具を選び、鍛冶場で製作と強化を行い、訓練所でスキルを習得。階と階の合間には店にも立ち寄れます。",
     returnTitle: "倒れても、戻って、また登る", returnText: "階をクリアするたびに進行状況が保存されます。倒れたら、最後にクリアした階からやり直しです。",
     videosTitle: "動画", shotsTitle: "スクリーンショット", shotsLead: "開発中のゲーム画面です。リリースまでに変更される場合があります。", newsTitle: "ニュース",
-    aboutTitle: "私たちについて", aboutText1: "Realizers Team はインディーゲームスタジオです。名前のとおり、私たちは夢を現実にする人の集まりです。", aboutText2: "塔の階ごとにルールが変わるPC向けアクションRPG『Trialspire』を開発しています。",
+    aboutTitle: "私たちについて", aboutText1: "Realizers Team はインディーゲームスタジオです。名前のとおり、私たちは夢を現実にする人の集まりです。", aboutText2: "塔の階ごとにルールが変わるPC向けアクションRPG『Realmspire』を開発しています。",
     logoAlt: "Realizers Team のロゴ：手書きのスタジオ名の上に浮かぶ二つの青い雲",
     communityTitle: "一緒に登ろう", communityText: "開発状況の確認、質問、感想は、ぜひ私たちのDiscordへ。",
     supportTitle: "サポート", supportText: "ご質問、不具合、取材のご依頼は、下記のアドレスまでメールでお寄せください。", copy: "アドレスをコピー", copied: "コピーしました", copyFailed: "コピーできませんでした。上のアドレスを選択してください。",
-    bugTitle: "『Trialspire』のバグ報告", bugStep1: "一時停止メニューを開き、「バグ報告」を選びます。", bugStep2: "起きたことを書いて、報告を保存します。報告はお使いのPCに保存されるだけで、自動で送信されることはありません。", bugStep3: "「フォルダーを開く」を選び、フォルダー内のすべてのファイルをメールに添付してお送りください。",
+    bugTitle: "『Realmspire』のバグ報告", bugStep1: "一時停止メニューを開き、「バグ報告」を選びます。", bugStep2: "起きたことを書いて、報告を保存します。報告はお使いのPCに保存されるだけで、自動で送信されることはありません。", bugStep3: "「フォルダーを開く」を選び、フォルダー内のすべてのファイルをメールに添付してお送りください。",
     email: "メール", backToTop: "ページの先頭へ", viewer: "スクリーンショットビューアー", previous: "前へ", next: "次へ", close: "閉じる", play: "再生",
     notFoundPage: "ページが見つかりません | Realizers Team", notFoundTitle: "ここに階はありません", notFoundText: "お探しのページは存在しません。", notFoundBack: "最初に戻る"
   }
