@@ -65,7 +65,7 @@ section>.wrap{padding-block:clamp(56px,8vw,112px)}
 .hero{position:relative;background:var(--sky);min-height:max(620px,62vw);overflow:hidden}
 .scene{position:absolute;inset:auto 0 0;width:100%;height:auto;min-height:560px;object-fit:cover;object-position:35% 100%;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
 .hero-text{position:relative;margin-left:47%;padding:clamp(32px,4.5vw,84px) clamp(18px,4vw,48px) 0 0;max-width:680px}
-.hero-text h1 img{width:min(100%,560px)}
+.hero-text h1 img{width:min(100%,500px)}
 .tagline{margin-top:14px;font-size:clamp(28px,3.3vw,46px);font-weight:800;line-height:1.1;text-wrap:balance}
 .hero-text p:not(.tagline,.actions){margin-top:12px;font-size:21px;max-width:44ch}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:22px}
