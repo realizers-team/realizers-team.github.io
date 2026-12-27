@@ -14,6 +14,16 @@
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{background:var(--white);color:var(--ink);font:500 19px/1.5 "Alegreya Sans","Trebuchet MS",sans-serif;overflow-x:clip}
+/* 한자·가나는 기기에 있는 글꼴로 (영문은 그대로 Alegreya Sans) */
+:lang(zh-Hans){font-family:"Alegreya Sans","PingFang SC","Microsoft YaHei UI","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+:lang(zh-Hant){font-family:"Alegreya Sans","PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+:lang(ja){font-family:"Alegreya Sans","Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP","Noto Sans CJK JP",sans-serif;word-break:auto-phrase}
+:is(:lang(zh),:lang(ja)) body{font-size:17px;line-height:1.7}
+:is(:lang(zh),:lang(ja)) :is(h2,h3,.tagline){line-height:1.3;letter-spacing:0}
+:is(:lang(zh),:lang(ja)) h2{font-size:clamp(28px,3.8vw,44px)}
+:is(:lang(zh),:lang(ja)) .tagline{font-size:clamp(26px,2.9vw,40px)}
+:is(:lang(zh),:lang(ja)) h3{font-size:23px}
+:is(:lang(zh),:lang(ja)) :is(.lead,.hero-text p:not(.tagline,.actions),.about p,.community p,.floor-view span){font-size:19px}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-underline-offset:.2em}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -35,8 +45,10 @@ section>.wrap{padding-block:clamp(56px,8vw,112px)}
 .top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:24px;min-height:64px;padding:6px clamp(18px,4vw,48px);background:var(--sky)}
 .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px;text-decoration:none;margin-right:auto;white-space:nowrap}
 .top nav{display:flex;gap:4px}
+.top nav a,.menu{white-space:nowrap}
 .top nav a{display:flex;align-items:center;min-height:44px;padding-inline:12px;font-weight:700;text-decoration:none;border-radius:6px}
 .top nav a:hover{background:#ffffff59}
+.language{min-height:44px;max-width:9.5em;padding-inline:10px;border:2px solid var(--ink);border-radius:6px;background:var(--sky);color:var(--ink);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
 .menu{display:none;min-height:44px;padding-inline:16px;border:2px solid var(--ink);border-radius:6px;background:none;font-weight:700}
 
 /* 첫 화면: 이미지 하늘 위쪽을 단색 하늘로 이어 붙임 */
@@ -66,7 +78,7 @@ section>.wrap{padding-block:clamp(56px,8vw,112px)}
 /* 특징 */
 .features{background:var(--deep);color:#eef7f8}
 .band-image{width:100%;height:clamp(300px,50vw,720px);object-fit:cover;object-position:50% 62%}
-.features>.feature-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 64px;padding-block:clamp(44px,6vw,80px) clamp(56px,8vw,112px)}
+.features>.feature-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 48px;padding-block:clamp(44px,6vw,80px) clamp(56px,8vw,112px)}
 .feature-list p{margin-top:10px;color:var(--mist);max-width:52ch}
 
 /* 영상 */
@@ -122,10 +134,13 @@ footer{background:var(--deep);color:var(--mist)}
 .foot-links{display:flex;flex-wrap:wrap;gap:4px 24px}
 .foot-links a{display:flex;align-items:center;min-height:44px}
 
-@media(max-width:960px){
+/* 메뉴 글자가 긴 언어(일본어)와 영상·소식 메뉴가 생길 때까지 고려한 너비 */
+@media(max-width:1200px){
   .menu{display:block}
   .top nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;padding:8px clamp(6px,3vw,36px) 16px;background:var(--sky)}
   .top nav.open{display:flex}
+}
+@media(max-width:960px){
   .tower{grid-template-columns:minmax(0,1fr);gap:14px}
   .floor-list{display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
   .floor-list button{justify-content:center;padding:0}
@@ -146,7 +161,13 @@ footer{background:var(--deep);color:var(--mist)}
   .shot-grid button:last-child:nth-child(even){grid-column:1/-1}
 }
 @media(max-width:480px){
+  .top{gap:8px}
+  .brand{gap:8px;font-size:18px}
+  .brand img{width:40px;height:auto}
+  .language{padding-inline:4px;font-size:15px}
+  .menu{padding-inline:10px}
   .floor-list{grid-template-columns:repeat(5,minmax(0,1fr))}
   .viewer-bar button{padding-inline:10px}
 }
+@media(max-width:400px){.brand img{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

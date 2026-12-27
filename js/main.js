@@ -1,5 +1,6 @@
 "use strict";
 {
+  const { text, pick } = I18N;
   const byId = id => document.getElementById(id);
   const make = (tag, props = {}, ...children) => {
     const element = Object.assign(document.createElement(tag), props);
@@ -34,22 +35,24 @@
   // ── 층 고르기
   const floorTabs = SITE.floors.map((floor, index) => {
     const tab = make("button", { type: "button", id: `floor-tab-${floor.n}` },
-      make("b", { textContent: floor.n }), make("span", { textContent: floor.name }));
+      make("b", { textContent: floor.n }), make("span"));
     tab.setAttribute("role", "tab");
     tab.setAttribute("aria-controls", "floor-view");
     tab.addEventListener("click", () => showFloor(index));
     return tab;
   });
+  let currentFloor = 0;
   const showFloor = index => {
+    currentFloor = index;
     const floor = SITE.floors[index];
     floorTabs.forEach((tab, i) => {
       tab.setAttribute("aria-selected", String(i === index));
       tab.tabIndex = i === index ? 0 : -1;
     });
     byId("floor-image").src = floor.src;
-    byId("floor-image").alt = `Floor ${floor.n}, ${floor.name}`;
-    byId("floor-name").textContent = floor.name;
-    byId("floor-goal").textContent = floor.goal;
+    byId("floor-image").alt = text("floorAlt", { n: floor.n, name: pick(floor.name) });
+    byId("floor-name").textContent = pick(floor.name);
+    byId("floor-goal").textContent = pick(floor.goal);
     byId("floor-view").setAttribute("aria-labelledby", floorTabs[index].id);
   };
   byId("floor-list").append(...floorTabs);
@@ -63,7 +66,6 @@
     showFloor(next);
     floorTabs[next].focus();
   });
-  showFloor(0);
 
   // ── 스크린샷 갤러리
   const viewer = byId("viewer");
@@ -72,12 +74,12 @@
     const count = SITE.screenshots.length;
     current = (index + count) % count;
     byId("viewer-image").src = SITE.screenshots[current].src;
-    byId("viewer-image").alt = SITE.screenshots[current].alt;
+    byId("viewer-image").alt = pick(SITE.screenshots[current].alt);
     byId("viewer-count").textContent = `${current + 1} / ${count}`;
   };
   byId("shot-grid").append(...SITE.screenshots.map((shot, index) => {
     const button = make("button", { type: "button" },
-      make("img", { loading: "lazy", width: 1600, height: 900, alt: shot.alt, src: shot.src }));
+      make("img", { loading: "lazy", width: 1600, height: 900, src: shot.src }));
     button.addEventListener("click", () => { showShot(index); viewer.showModal(); });
     return button;
   }));
@@ -91,17 +93,18 @@
   });
 
   // ── 영상 (유튜브는 누르기 전까지 아무것도 재생·추적하지 않음)
-  byId("video-grid").append(...SITE.videos.map(video => {
+  const showVideos = () => byId("video-grid").replaceChildren(...SITE.videos.map(video => {
+    const title = pick(video.title);
     let frame;
     if (video.youtube) {
       frame = make("button", { type: "button", className: "video-frame" },
         make("img", { loading: "lazy", alt: "", src: video.poster || `https://i.ytimg.com/vi/${video.youtube}/hqdefault.jpg` }),
-        make("span", { className: "play", textContent: "Play" }));
-      frame.setAttribute("aria-label", `Play ${video.title}`);
+        make("span", { className: "play", textContent: text("play") }));
+      frame.setAttribute("aria-label", `${text("play")}: ${title}`);
       frame.addEventListener("click", () => {
         const player = make("iframe", {
           src: `https://www.youtube-nocookie.com/embed/${video.youtube}?autoplay=1`,
-          title: video.title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen",
+          title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen",
           referrerPolicy: "strict-origin-when-cross-origin"
         });
         frame.replaceWith(make("div", { className: "video-frame" }, player));
@@ -110,17 +113,17 @@
       frame = make("div", { className: "video-frame" },
         make("video", { controls: true, preload: "none", playsInline: true, src: video.file, poster: video.poster || "" }));
     }
-    return make("figure", {}, frame, make("figcaption", { textContent: video.title }));
+    return make("figure", {}, frame, make("figcaption", { textContent: title }));
   }));
 
   // ── 소식
-  byId("news-grid").append(...SITE.news.map(item => {
+  const showNews = () => byId("news-grid").replaceChildren(...SITE.news.map(item => {
     const article = make("article");
     if (item.image) article.append(make("img", { loading: "lazy", alt: "", src: item.image }));
     article.append(make("time", { dateTime: item.date, textContent:
-      new Date(`${item.date}T00:00:00`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }) }));
-    article.append(make("h3", {}, item.url ? make("a", { href: item.url, textContent: item.title }) : item.title));
-    article.append(make("p", { textContent: item.text }));
+      new Date(`${item.date}T00:00:00`).toLocaleDateString(I18N.language === "en" ? "en-US" : I18N.language, { year: "numeric", month: "long", day: "numeric" }) }));
+    article.append(make("h3", {}, item.url ? make("a", { href: item.url, textContent: pick(item.title) }) : pick(item.title)));
+    article.append(make("p", { textContent: pick(item.text) }));
     return article;
   }));
 
@@ -128,9 +131,23 @@
   byId("copy-mail").addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText("realizersteam.cs@gmail.com");
-      byId("copy-status").textContent = "Copied";
+      byId("copy-status").textContent = text("copied");
     } catch {
-      byId("copy-status").textContent = "Could not copy. Please select the address above.";
+      byId("copy-status").textContent = text("copyFailed");
     }
   });
+
+  // ── 언어 (고정 문구는 js/i18n.js가 바꾸고, 여기서는 content.js로 만든 부분을 다시 그림)
+  const shotImages = byId("shot-grid").querySelectorAll("img");
+  const showLanguage = () => {
+    floorTabs.forEach((tab, index) => { tab.querySelector("span").textContent = pick(SITE.floors[index].name); });
+    showFloor(currentFloor);
+    shotImages.forEach((image, index) => { image.alt = pick(SITE.screenshots[index].alt); });
+    showVideos();
+    showNews();
+    byId("copy-status").textContent = "";
+    byId("language").value = I18N.language;
+  };
+  byId("language").addEventListener("change", event => { I18N.choose(event.target.value); showLanguage(); });
+  showLanguage();
 }
