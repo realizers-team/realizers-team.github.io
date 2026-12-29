@@ -22,81 +22,76 @@ const SITE = {
 
   // 스크린샷 갤러리. 순서대로 표시됩니다.
   screenshots: [
-    { src: "images/screenshots/frost-field.jpg", alt: {
-      en: "The climber casts a frost field in a hall hung with red banners",
-      "zh-Hans": "攀登者在悬挂红色旗帜的大厅中展开冰霜领域",
-      "zh-Hant": "攀登者在懸掛紅色旗幟的大廳中展開冰霜領域",
-      ja: "赤い旗が並ぶ広間でアイスフィールドを放つ登塔者" } },
+    { src: "images/screenshots/keeper-flames.jpg", alt: {
+      en: "A fire tornado engulfs the tenth-floor keeper mid-strike",
+      "zh-Hans": "火焰龙卷在第10层守关者出招的瞬间将其吞没",
+      "zh-Hant": "火焰龍捲在第 10 層守門人出招的瞬間將其吞沒",
+      ja: "一撃を放つ10階の番人をファイアトルネードが包み込む" } },
+    { src: "images/screenshots/keeper-frost.jpg", alt: {
+      en: "Frost crystals burst under the keeper as it slams the ground",
+      "zh-Hans": "守关者砸向地面时，冰霜结晶在它脚下迸发",
+      "zh-Hant": "守門人砸向地面時，冰霜結晶在它腳下迸發",
+      ja: "地面を叩きつける番人の足元で氷の結晶が弾ける" } },
+    { src: "images/screenshots/dignitary-spirits.jpg", alt: {
+      en: "Summoned spirits circle the climber as the city dignitary and his guards close in",
+      "zh-Hans": "城市权贵与护卫逼近时，召唤出的精灵环绕着攀登者",
+      "zh-Hant": "城市權貴與護衛逼近時，召喚出的精靈環繞著攀登者",
+      ja: "街の高官と護衛が迫る中、召喚した精霊が登塔者の周りを巡る" } },
     { src: "images/screenshots/town.jpg", alt: {
       en: "Thatched houses in the town at the foot of the climb",
       "zh-Hans": "攀登起点小镇上的茅草屋",
       "zh-Hant": "攀登起點小鎮上的茅草屋",
       ja: "塔の麓の町に並ぶ茅葺きの家々" } },
-    { src: "images/screenshots/fire-in-the-maze.jpg", alt: {
-      en: "A fire tornado tears through skeletons in the underground maze",
-      "zh-Hans": "火焰风暴在地下迷宫中席卷骷髅",
-      "zh-Hant": "火焰風暴在地下迷宮中席捲骷髏",
-      ja: "地下迷宮でスケルトンを巻き込むファイアストーム" } },
-    { src: "images/screenshots/city-fire.jpg", alt: {
-      en: "A fire tornado in the middle of a city square at dusk",
-      "zh-Hans": "黄昏时分，城市广场中央的火焰风暴",
-      "zh-Hant": "黃昏時分，城市廣場中央的火焰風暴",
-      ja: "夕暮れの都市の広場に立ちのぼるファイアストーム" } },
-    { src: "images/screenshots/stone-guardian.jpg", alt: {
-      en: "The climber raises a sword against a stone guardian",
-      "zh-Hans": "攀登者举剑面对石之守护者",
-      "zh-Hant": "攀登者舉劍面對石之守護者",
-      ja: "石の守護者に剣を構える登塔者" } },
-    { src: "images/screenshots/lava-fields.jpg", alt: {
-      en: "Fighting beside a lake of lava",
-      "zh-Hans": "在熔岩湖畔战斗",
-      "zh-Hant": "在熔岩湖畔戰鬥",
-      ja: "溶岩の湖のほとりでの戦い" } },
-    { src: "images/screenshots/frozen-plains.jpg", alt: {
-      en: "Monsters frozen in ice among giant horns on the plains",
-      "zh-Hans": "平原的巨角之间，被冰封的怪物",
-      "zh-Hant": "平原的巨角之間，被冰封的怪物",
-      ja: "巨大な角が並ぶ平原で凍りついたモンスターたち" } },
-    { src: "images/screenshots/beach.jpg", alt: {
-      en: "The climber stands on a quiet beach under a palm tree",
-      "zh-Hans": "攀登者站在宁静海滩的棕榈树下",
-      "zh-Hant": "攀登者站在寧靜海灘的棕櫚樹下",
-      ja: "静かな浜辺のヤシの木の下に立つ登塔者" } },
-    { src: "images/screenshots/keeper-fight.jpg", alt: {
-      en: "The climber swings a greatsword at the horned keeper of the tenth floor",
-      "zh-Hans": "攀登者向第10层的长角守关者挥下大剑",
-      "zh-Hant": "攀登者向第 10 層的長角守門人揮下大劍",
-      ja: "10階の角を持つ番人に大剣を振るう登塔者" } },
-    { src: "images/screenshots/mountain-hammer.jpg", alt: {
-      en: "The climber raises a war hammer over monsters in the misty mountains",
-      "zh-Hans": "雾气笼罩的山中，攀登者向怪物举起战锤",
-      "zh-Hant": "霧氣籠罩的山中，攀登者向怪物舉起戰錘",
-      ja: "霧深い山でモンスターに戦槌を振り上げる登塔者" } },
-    { src: "images/screenshots/volcano-greatsword.jpg", alt: {
-      en: "A greatsword strike beside a river of lava",
-      "zh-Hans": "在熔岩河畔挥出的大剑一击",
-      "zh-Hant": "在熔岩河畔揮出的大劍一擊",
-      ja: "溶岩の川のそばで放つ大剣の一撃" } },
-    { src: "images/screenshots/frost-by-the-lava.jpg", alt: {
-      en: "A frost field freezes a monster on the edge of a lava lake",
-      "zh-Hans": "冰霜领域在熔岩湖边冻住怪物",
-      "zh-Hant": "冰霜領域在熔岩湖邊凍住怪物",
-      ja: "溶岩の湖のふちでモンスターを凍らせるアイスフィールド" } },
-    { src: "images/screenshots/wasteland-longsword.jpg", alt: {
-      en: "A longsword strike against armored soldiers inside the wasteland walls",
-      "zh-Hans": "在荒芜之地的城墙内，向重甲士兵挥出长剑",
-      "zh-Hant": "在荒蕪之地的城牆內，向重甲士兵揮出長劍",
-      ja: "荒廃した地の城壁の中で、鎧の兵士たちに放つ長剣の一撃" } },
-    { src: "images/screenshots/storm-orbs.jpg", alt: {
-      en: "Storm orbs circle the climber on the volcano",
-      "zh-Hans": "火山上，雷球环绕着攀登者",
-      "zh-Hant": "火山上，雷球環繞著攀登者",
-      ja: "火山で登塔者の周りを巡る雷球" } },
-    { src: "images/screenshots/forest-sword.jpg", alt: {
-      en: "A sword strike among ferns and pale sand in the forest",
-      "zh-Hans": "在森林的蕨类与浅色沙地间挥出的一剑",
-      "zh-Hant": "在森林的蕨類與淺色沙地間揮出的一劍",
-      ja: "森のシダと白い砂の中で放つ剣の一撃" } }
+    { src: "images/screenshots/fields-fire-tornado.jpg", alt: {
+      en: "A fire tornado rises among the trees of the fields",
+      "zh-Hans": "火焰龙卷在原野的树林间升起",
+      "zh-Hant": "火焰龍捲在原野的樹林間升起",
+      ja: "野原の木立の中に立ち上るファイアトルネード" } },
+    { src: "images/screenshots/forest-fire-tornado.jpg", alt: {
+      en: "A fire tornado lights up the forest floor",
+      "zh-Hans": "火焰龙卷照亮了森林的地面",
+      "zh-Hant": "火焰龍捲照亮了森林的地面",
+      ja: "森の地面を照らすファイアトルネード" } },
+    { src: "images/screenshots/fields-frost.jpg", alt: {
+      en: "Frost crystals burst from the ground around the climber",
+      "zh-Hans": "冰霜结晶在攀登者周围破土而出",
+      "zh-Hant": "冰霜結晶在攀登者周圍破土而出",
+      ja: "登塔者の周りの地面から氷の結晶が突き出す" } },
+    { src: "images/screenshots/city-fire-tornado.jpg", alt: {
+      en: "A fire tornado burns through a guard in the city square",
+      "zh-Hans": "火焰龙卷在城市广场上烧向守卫",
+      "zh-Hant": "火焰龍捲在城市廣場上燒向守衛",
+      ja: "街の広場で衛兵を焼くファイアトルネード" } },
+    { src: "images/screenshots/mountain-fire-tornado.jpg", alt: {
+      en: "A fire tornado catches a giant spider on the mountain path",
+      "zh-Hans": "火焰龙卷在山路上卷住了巨型蜘蛛",
+      "zh-Hant": "火焰龍捲在山路上捲住了巨型蜘蛛",
+      ja: "山道で巨大な蜘蛛を捉えるファイアトルネード" } },
+    { src: "images/screenshots/mountain-spider-charge.jpg", alt: {
+      en: "A charge crashes into giant spiders on the mountain",
+      "zh-Hans": "在山上冲锋撞向巨型蜘蛛",
+      "zh-Hant": "在山上衝鋒撞向巨型蜘蛛",
+      ja: "山で巨大な蜘蛛の群れに突進を叩き込む" } },
+    { src: "images/screenshots/volcano-frost.jpg", alt: {
+      en: "Frost crystals spread across the rock above the lava",
+      "zh-Hans": "冰霜结晶在熔岩之上的岩石上蔓延",
+      "zh-Hant": "冰霜結晶在熔岩之上的岩石上蔓延",
+      ja: "溶岩の上の岩場に広がる氷の結晶" } },
+    { src: "images/screenshots/volcano-fire-tornadoes.jpg", alt: {
+      en: "Fire tornadoes spin beside a river of lava",
+      "zh-Hans": "火焰龙卷在熔岩河边旋转",
+      "zh-Hant": "火焰龍捲在熔岩河邊旋轉",
+      ja: "溶岩の川のそばで渦巻くファイアトルネード" } },
+    { src: "images/screenshots/keeper-arena-fire.jpg", alt: {
+      en: "Fire and sparks fill the keeper's arena on the tenth floor",
+      "zh-Hans": "火焰与火花充满了第10层守关者的竞技场",
+      "zh-Hant": "火焰與火花充滿了第 10 層守門人的競技場",
+      ja: "10階の番人の闘技場を炎と火花が満たす" } },
+    { src: "images/screenshots/forest-blade-dance.jpg", alt: {
+      en: "A flurry of blades among forest beasts on pale sand",
+      "zh-Hans": "在浅色沙地上，对森林野兽施展连续斩击",
+      "zh-Hant": "在淺色沙地上，對森林野獸施展連續斬擊",
+      ja: "白い砂の上で森の獣たちに連続斬りを浴びせる" } }
   ],
 
   // 층 소개
