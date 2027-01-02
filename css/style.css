@@ -183,3 +183,15 @@ footer{background:var(--deep);color:var(--mist)}
 }
 @media(max-width:400px){.brand img{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* 법적 문서 (privacy.html) */
+.legal{max-width:860px;padding-block:clamp(40px,6vw,80px)}
+.legal h1{font-size:clamp(38px,5vw,58px);font-weight:800;line-height:1.08}
+.legal h2{margin-top:44px;font-size:28px}
+.legal h3{margin-top:24px;font-size:21px}
+.legal p,.legal ul{margin-top:14px;max-width:70ch}
+.legal ul{padding-left:1.3em}
+.legal li{margin-top:8px}
+.legal code{font-family:Consolas,"Courier New",monospace;font-size:.9em;overflow-wrap:anywhere}
+.legal-date{font-weight:700}
+.legal-back{margin-top:48px}

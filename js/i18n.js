@@ -25,7 +25,7 @@ const TRANSLATIONS = {
     communityTitle: "与我们一起攀登", communityText: "想了解开发进展、提问或告诉我们你的想法，欢迎来我们的 Discord。",
     supportTitle: "支持", supportText: "如有疑问、遇到问题或媒体垂询，请发送邮件至以下地址。", copy: "复制地址", copied: "已复制", copyFailed: "无法复制，请手动选择上方的地址。",
     bugTitle: "反馈《Trialhold》的问题", bugStep1: "打开暂停菜单，选择“反馈问题”。", bugStep2: "描述发生的情况，然后保存报告。报告只保存在你的电脑上，不会自动发送任何内容。", bugStep3: "选择“打开文件夹”，将该文件夹中的所有文件作为附件，通过邮件发送给我们。",
-    email: "邮件", backToTop: "回到顶部", viewer: "截图查看器", previous: "上一张", next: "下一张", close: "关闭", play: "播放",
+    email: "邮件", privacy: "隐私政策", backToTop: "回到顶部", viewer: "截图查看器", previous: "上一张", next: "下一张", close: "关闭", play: "播放",
     notFoundPage: "找不到页面 | Realizers Team", notFoundTitle: "这里没有楼层", notFoundText: "你要找的页面不存在。", notFoundBack: "回到起点"
   },
   "zh-Hant": {
@@ -48,7 +48,7 @@ const TRANSLATIONS = {
     communityTitle: "與我們一起攀登", communityText: "想了解開發進度、提問或告訴我們你的想法，歡迎來我們的 Discord。",
     supportTitle: "支援", supportText: "如有疑問、遇到問題或媒體洽詢，請寄電子郵件至以下地址。", copy: "複製地址", copied: "已複製", copyFailed: "無法複製，請手動選取上方的地址。",
     bugTitle: "回報《Trialhold》的錯誤", bugStep1: "開啟暫停選單，選擇「回報錯誤」。", bugStep2: "描述發生的情況，然後儲存報告。報告只會存在你的電腦上，不會自動傳送任何內容。", bugStep3: "選擇「開啟資料夾」，將該資料夾中的所有檔案附加到電子郵件寄給我們。",
-    email: "電子郵件", backToTop: "回到頂端", viewer: "螢幕截圖檢視器", previous: "上一張", next: "下一張", close: "關閉", play: "播放",
+    email: "電子郵件", privacy: "隱私權政策", backToTop: "回到頂端", viewer: "螢幕截圖檢視器", previous: "上一張", next: "下一張", close: "關閉", play: "播放",
     notFoundPage: "找不到頁面 | Realizers Team", notFoundTitle: "這裡沒有樓層", notFoundText: "你要找的頁面不存在。", notFoundBack: "回到起點"
   },
   "ja": {
@@ -71,7 +71,7 @@ const TRANSLATIONS = {
     communityTitle: "一緒に登ろう", communityText: "開発状況の確認、質問、感想は、ぜひ私たちのDiscordへ。",
     supportTitle: "サポート", supportText: "ご質問、不具合、取材のご依頼は、下記のアドレスまでメールでお寄せください。", copy: "アドレスをコピー", copied: "コピーしました", copyFailed: "コピーできませんでした。上のアドレスを選択してください。",
     bugTitle: "『Trialhold』のバグ報告", bugStep1: "一時停止メニューを開き、「バグ報告」を選びます。", bugStep2: "起きたことを書いて、報告を保存します。報告はお使いのPCに保存されるだけで、自動で送信されることはありません。", bugStep3: "「フォルダーを開く」を選び、フォルダー内のすべてのファイルをメールに添付してお送りください。",
-    email: "メール", backToTop: "ページの先頭へ", viewer: "スクリーンショットビューアー", previous: "前へ", next: "次へ", close: "閉じる", play: "再生",
+    email: "メール", privacy: "プライバシーポリシー", backToTop: "ページの先頭へ", viewer: "スクリーンショットビューアー", previous: "前へ", next: "次へ", close: "閉じる", play: "再生",
     notFoundPage: "ページが見つかりません | Realizers Team", notFoundTitle: "ここに階はありません", notFoundText: "お探しのページは存在しません。", notFoundBack: "最初に戻る"
   }
 };
